@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+  <ribbon startFromScratch="false">
+    <tabs>
+      <tab id="refManagerTab" label="参考文献" insertAfterMso="TabReferences">
+        <group id="refManagerGroup" label="Reference Manager">
+          <button id="btnAnalyze"
+                  label="分析引用"
+                  screentip="Analyze Citations / 分析文档中的引用情况"
+                  onAction="OnAnalyzeClick"
+                  size="large"
+                  imageMso="ReviewCompareDocuments"/>
+          <button id="btnReorder"
+                  label="重排文献"
+                  screentip="Reorder References / 按出现顺序重排参考文献"
+                  onAction="OnReorderClick"
+                  size="large"
+                  imageMso="SortDialog"/>
+          <separator id="sep1"/>
+          <button id="btnHelp"
+                  label="帮助"
+                  screentip="Help / 使用帮助"
+                  onAction="OnHelpClick"
+                  size="normal"
+                  imageMso="Help"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

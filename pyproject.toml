@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docx-reference-manager"
+version = "1.0.0"
+description = "Automated reference citation reordering tool for .docx documents, with WPS Office plugin support"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+keywords = ["docx", "reference", "citation", "reorder", "wps", "word", "academic"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing :: Markup",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "python-docx>=0.8.11",
+    "lxml>=4.9.0",
+]
+
+[project.optional-dependencies]
+gui = ["tkinterdnd2>=0.3"]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[project.scripts]
+docx-ref = "ref_manager.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/docx-reference-manager"
+Issues = "https://github.com/yourusername/docx-reference-manager/issues"
+
+[tool.setuptools.packages.find]
+include = ["ref_manager*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,19 @@
+{
+  "name": "DocxReferenceManager",
+  "version": "1.0.0",
+  "displayName": "Reference Manager / 参考文献管理",
+  "description": "Automatically reorder [N]-style citations and reference lists in .docx documents",
+  "description_cn": "自动按正文出现顺序重排 [N] 格式的参考文献编号与文献列表",
+  "author": "",
+  "type": "wps",
+  "url": "index.html",
+  "icon": "images/icon.svg",
+  "ribbon": "ribbon.xml",
+  "engines": {
+    "wps": ">=11.1.0"
+  },
+  "permissions": [
+    "ActiveDocument",
+    "FileSystem"
+  ]
+}
